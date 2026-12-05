@@ -11,8 +11,7 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v7
       - name: Install linter
-        run: pip install pylint
+        run: pip install ruff
       # this step will run linter
       - name: check the files for linting errors
-        run: pylint *.py
-
+        run: ruff check . 
