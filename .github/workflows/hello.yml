@@ -13,4 +13,4 @@ jobs:
 
     steps:
       - name: say hello to everyone 
-        run: echo "Heelo Dosto"
+        run: echo "Hello Dosto"
