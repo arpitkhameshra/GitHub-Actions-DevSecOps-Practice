@@ -1,0 +1,35 @@
+name: CICD workflows
+
+on: 
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: clone
+        run: echo "cloning the code"
+
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build
+        run: echo "building the code"
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: test
+        run: echo "testing the code"
+
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: deploy
+        run: echo "deployig the code"
+
+        
+    
